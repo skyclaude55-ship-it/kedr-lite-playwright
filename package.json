@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "name": "kedr-lite-tests",
+  "private": true
+}
